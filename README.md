@@ -4,6 +4,8 @@ I found coding a little later in life while doing my masters. I haven't finished
 Now I'm building a new-gen data platform with Albert retailer. And trying to stick my fingers into developer ai tooling as well.
 I do like to build pro bono when I can so if you have a project that might interest me shoot me an email to tadeasfort@proton.me.
 
+I also play way too much Darktide, so I made the [Darktide Havoc Guide](https://havoc-guide.tadeasfort.dev) and [TadeusForge](https://forge.tadeasfort.dev), a build editor that works out the breakpoints for you.
+
 ---
 
 <div align="center">
